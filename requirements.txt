@@ -1,0 +1,23 @@
+# Core scientific stack
+# No upper bound on numpy so Python 3.13 picks a version with prebuilt wheels
+# (numpy>=2.1). TensorFlow constrains the upper bound transitively.
+numpy>=1.24
+pandas>=2.0
+scipy>=1.10
+
+# Data source
+yfinance>=0.2.40
+
+# Machine learning
+scikit-learn>=1.3
+statsmodels>=0.14
+
+# Deep learning
+# >=2.18 supports Python 3.13; pip resolves the right wheel per interpreter.
+tensorflow>=2.16
+
+# Visualisation
+matplotlib>=3.7
+
+# Dashboard
+streamlit>=1.30
